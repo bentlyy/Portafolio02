@@ -1,0 +1,67 @@
+.section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-snap-align: start;
+  position: relative;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.section-content {
+  max-width: 800px;
+  color: white;
+  z-index: 2;
+}
+
+.section-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.section-content p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.section-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.section-button {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.section-button:hover {
+  background-color: white;
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .section-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .section-content p {
+    font-size: 1.2rem;
+  }
+  
+  .section-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
